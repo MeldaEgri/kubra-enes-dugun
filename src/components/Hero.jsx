@@ -1,4 +1,4 @@
-import { COUPLE, DATE_TEXT } from '../constants'
+import { COUPLE, DATE_TEXT, VENUE } from '../constants'
 
 import { LeafCorner } from './BotanicalDecor'
 
@@ -12,11 +12,8 @@ export default function Hero() {
         flip
       />
 
-      <div className="hero__film-detail" aria-hidden="true">
-        <span className="hero__rec">REC ●</span>
-      </div>
-
       <div className="hero__content">
+        <p className="hero__eyebrow">Evleniyoruz</p>
         <div className="hero__names">
           <span className="hero__name hero__name--script">
             {COUPLE.bride}
@@ -35,15 +32,7 @@ export default function Hero() {
           {DATE_TEXT.long}
         </p>
 
-        <div
-          className="camera-frame camera-frame--subtle"
-          aria-hidden="true"
-        >
-          <span className="camera-frame__corner camera-frame__corner--tl" />
-          <span className="camera-frame__corner camera-frame__corner--tr" />
-          <span className="camera-frame__corner camera-frame__corner--bl" />
-          <span className="camera-frame__corner camera-frame__corner--br" />
-        </div>
+        <p className="hero__place">{VENUE.name} · Konya</p>
       </div>
 
       {/* SAYFANIN DEVAM ETTİĞİNİ GÖSTEREN YAZI */}

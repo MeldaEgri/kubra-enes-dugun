@@ -27,16 +27,15 @@ export const VENUE = {
 }
 
 export const FAMILIES = {
-  bride: {
+  bride: {  
     title: 'Kübra Gümüş Ailesi',
-    parents: 'Ayşe & Hasan',
+    parents: 'Emine & Hasan',
     homeUrl: 'https://www.google.com/maps/search/?api=1&query=%C3%87atalh%C3%B6y%C3%BCk%20Mahallesi%20Tepeo%C4%9Flu%20Sokak%20No%3A23/5%20Karatay%20Konya',
   },
   groom: {
     title: 'Enes Karacığay Ailesi',
     parents: 'Havva Hanım & Mehmet',
-    homeUrl: 'https://www.google.com/maps/search/?api=1&query=%C3%87atalh%C3%B6y%C3%BCk%20Mahallesi%20Tepeo%C4%9Flu%20Sokak%20No%3A23/5%20Karatay%20Konya',
-  },
+    homeUrl: 'https://maps.app.goo.gl/akauhiyCDnyosvMV6',  },
 }
 
 export const ASSETS = {

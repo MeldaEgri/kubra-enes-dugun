@@ -22,7 +22,9 @@ export default function FamilySection() {
             </h3>
 
             <p className="families__parents">
-              {FAMILIES.bride.parents}
+              {FAMILIES.bride.parents.split(' & ')[0]}
+              <span className="families__amp">&amp;</span>
+              {FAMILIES.bride.parents.split(' & ')[1]}
             </p>
 
             <a
@@ -31,7 +33,7 @@ export default function FamilySection() {
               rel="noopener noreferrer"
               className="family-direction"
             >
-              📍 Gelin evine gitmek için tıklayın
+              📍 Gelin evine yol tarifi
             </a>
           </div>
 
@@ -47,7 +49,9 @@ export default function FamilySection() {
             </h3>
 
             <p className="families__parents">
-              {FAMILIES.groom.parents}
+              {FAMILIES.groom.parents.split(' & ')[0]}
+              <span className="families__amp">&amp;</span>
+              {FAMILIES.groom.parents.split(' & ')[1]}
             </p>
 
             <a
@@ -56,7 +60,7 @@ export default function FamilySection() {
               rel="noopener noreferrer"
               className="family-direction"
             >
-              📍 Damat evine gitmek için tıklayın
+              📍 Damat evine yol tarifi
             </a>
           </div>
 
