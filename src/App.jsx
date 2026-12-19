@@ -20,7 +20,7 @@ export default function App() {
 
   return (
     <>
-      <IntroVideoModal
+      <IntroVideoModal  
         isOpen={introOpen}
         onClose={handleIntroClose}
       />

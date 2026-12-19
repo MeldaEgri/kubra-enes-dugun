@@ -1,7 +1,7 @@
 // Davetiyedeki tüm bilgiler bu dosyadan değiştirilir.
 const DATE = '2027-01-31'
-const START = '19:00'
-const END = '23:00'
+const START = '14:00'
+const END = '19:00'
 
 export const WEDDING_DATE = new Date(`${DATE}T${START}:00+03:00`)
 
@@ -23,7 +23,7 @@ export const COUPLE = {
 export const VENUE = {
   name: 'Kral Kepçe',
   mapsUrl: 'https://maps.app.goo.gl/s1hz4PoSkGwSeohs8',
-  embedUrl: 'https://maps.google.com/maps?q=37.8109373,32.4326444&hl=tr&z=15&output=embed',
+  embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3152.108082138241!2d32.4326444!3d37.8109373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14d08118a39a02a1%3A0xc094395e7c51829a!2zS3JhbCBLZXDDp2UgRMO8xJ_DvG4gU2Fsb25sYXLEsQ!5e0!3m2!1str!2str!4v1797172632033!5m2!1str!2str',
 }
 
 export const FAMILIES = {
