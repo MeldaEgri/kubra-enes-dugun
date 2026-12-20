@@ -22,7 +22,7 @@ export default function PhotoUploadQR() {
           </h2>
 
           <p className="photo-upload__text">
-            Bu güzel geceden geriye kalan kareleri
+            Bu güzel günden geriye kalan kareleri
             bizimle paylaşın.
           </p>
 
